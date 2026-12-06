@@ -1,12 +1,12 @@
 ---
 layout: post
 title:  "2026年11月の気になるインターネット記事をピックアップ"
-date:   2026-12-06 22:05:27 +0900
+date:   2026-12-06 20:05:27 +0900
 categories: diary
 image:
   path: /assets/img/daily-cyberattacks-oct2026.jpg # Add image post (optional)
 tags: [news] # add tag
-description: 2026年10月の気になった記事を読んでみる
+description: 2026年11月の気になった記事を読んでみる
 ---
 
 [ブラック・オクトーバー](https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%A9%E3%83%83%E3%82%AF%E3%83%BB%E3%82%AA%E3%82%AF%E3%83%88%E3%83%BC%E3%83%90%E3%83%BC)
