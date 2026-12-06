@@ -4,7 +4,7 @@ title:  "2026年11月の気になるインターネット記事をピックア�
 date:   2026-12-06 20:05:27 +0900
 categories: diary
 image:
-  path: /assets/img/daily-cyberattacks-oct2026.jpg # Add image post (optional)
+  path: /assets/img/emudhra.jpg # Add image post (optional)
 tags: [news] # add tag
 description: 2026年11月の気になった記事を読んでみる
 ---
