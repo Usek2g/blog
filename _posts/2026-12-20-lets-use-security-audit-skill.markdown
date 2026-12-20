@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Cloudflare Security Audit Skillを使ってアプリの脆弱性を診断"
-date:   2026-12-20 22:15:27 +0900
+date:   2026-12-20 09:15:27 +0900
 categories: diary
 image:
   path: /assets/img/security-audit-skill.jpg # Add image post (optional)
@@ -9,8 +9,15 @@ tags: [ai,security] # add tag
 description: 目には目を、AIにはAIを。AIを使ったセキュリティ脆弱性対策
 ---
 
+この記事（主に第2章）で検証した内容は以下のPDFにまとめてあります。長い文章は読まれない（AIに要約される）1年になりましたし、見せ方を工夫していかないとなぁ。
+
+<iframe class="speakerdeck-iframe" frameborder="0" src="https://speakerdeck.com/player/ed9f2ab372fa4563aaa6124bd6e76164" title="Security Audit Skillを使って   アプリの脆弱性を賢く診断する" allowfullscreen="true" allow="web-share" style="border: 0px; background: padding-box rgba(0, 0, 0, 0.1); margin: 0px; padding: 0px; border-radius: 6px; box-shadow: rgba(0, 0, 0, 0.2) 0px 5px 40px; width: 100%; height: auto; aspect-ratio: 560 / 315;" data-ratio="1.7777777777777777"></iframe>
+
+---
+
 毎日のようにAIを利用したサイバー攻撃のニュースが流れてきてもううんざりです。**「AIがなかったころに作られたソフトウェア・サービスはAIには勝てない。AIを使って全部作り直すべき」**と誰かがSNSで言っていました。なんというものを人類が作ってしまったのか。
 残念ながらAIに対してはAIで対抗するしかありません。
+今回はタイトルにあるCloudflare謹製の脆弱性診断AIスキル「Security Audit Skill」を紹介します。
 
 [https://github.com/cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill)
 
@@ -27,6 +34,7 @@ Cloudflareによるとこのスキルは「偵察」「探索・ハンティン�
 
 - 第1章：”Security Audit Skillを無料で試してみた”。OSSのAIエージェントツールAiderとGoogle AI Studioの無料枠を利用してSecurity Audit Skillを動かします。しかし無料のGoogle AIを利用するため、すぐに使用量の上限に引っかかってしまいますので簡単な解説にとどまります。
 - 第2章：”Security Audit SkillをClaudeを利用してさらに深堀してみた”。こちらはある程度パワーのあるLLMモデル（お金がかかるので家では使えない）を使ってSecurity Audit Skillが実際に何をやっているのかをログを追いながら調べてみました
+
 
 # 第1章：Security Audit Skillを無料で試してみた
 
